@@ -1,0 +1,21 @@
+{
+  "scheme": "NeoPulse-Shield v1",
+  "layers": [
+    "Dilithium3 (NTRU lattice)",
+    "HMAC-SHA3-256",
+    "UOV-sim (F_256^112)"
+  ],
+  "security_bits": 128,
+  "nist_standard": "FIPS 204 (Dilithium3 layer)",
+  "sign_ms_avg": 30.79,
+  "sign_ms_min": 29.57,
+  "verify_ms_avg": 11.55,
+  "rsa4096_sign_ms": 2100,
+  "speedup_vs_rsa": 68.2,
+  "sig_size_bytes": 3381,
+  "pk_size_bytes": 1952,
+  "quantum_safe": true,
+  "shor_resistant": true,
+  "grover_resistant": true,
+  "benchmark_runs": 10
+}

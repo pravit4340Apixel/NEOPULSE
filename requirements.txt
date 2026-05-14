@@ -1,0 +1,94 @@
+# ================================
+# HOLISTIC HEALTH PLATFORM
+# requirements.txt
+# ================================
+
+# --- Core API ---
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# --- Database ---
+sqlalchemy==2.0.25
+aiosqlite==0.19.0
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# --- DuckDB Analytics ---
+duckdb==0.10.0
+
+# --- Auth ---
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+
+torch==2.1.2
+torchvision==0.16.2
+torchaudio==2.1.2
+
+# --- HuggingFace AI Stack ---
+# Required by all four lazy-loaded HF models (StressRoBERTa, BioClinicalBERT DDI,
+# ViT-FER, DistilRoBERTa Emotion). All run on CPU; graceful fallback when unavailable.
+transformers==4.38.2          # bumped from 4.36.2 — better ViT + RoBERTa pipeline support
+huggingface_hub>=0.21.4       # try_to_load_from_cache used in start.py check_hf_models()
+hf_xet>=0.1.0                 # Xet Storage transport — eliminates the hf_xet warning at runtime
+accelerate>=0.26.0            # transformers pipeline efficiency (device_map, fp16 guards)
+safetensors>=0.4.2            # fast weight loading for all HF checkpoints
+
+numpy==1.26.3
+pandas==2.1.4
+scikit-learn==1.4.0
+Pillow==10.2.0
+opencv-python-headless==4.9.0.80
+
+# --- Audio / Voice ---
+openai-whisper==20231117
+edge-tts==6.1.9
+soundfile==0.12.1
+librosa==0.10.1
+
+# --- Sentiment & NLP ---
+sentencepiece==0.1.99
+protobuf==3.20.3
+
+# --- Computer Vision / Emotion Detection ---
+mediapipe==0.10.9
+
+# --- GNN (Drug Interaction) ---
+torch-geometric==2.4.0
+
+# --- Vector Search / RAG ---
+sentence-transformers==2.3.1
+
+# --- Post-Quantum Crypto ---
+pqcrypto>=0.4.0
+tenseal==0.3.16
+dilithium-py>=1.4.0     # NIST FIPS 204 CRYSTALS-Dilithium3 — NeoPulse-Shield Layer 1
+
+# --- Scheduling ---
+apscheduler==3.10.4
+
+# --- Real-time / WebSockets ---
+websockets==12.0
+python-socketio==5.11.0
+
+# --- Background Tasks ---
+celery==5.3.6
+redis==5.0.1
+
+# --- HTTP Client ---
+httpx==0.26.0
+
+# --- Utilities ---
+python-dotenv==1.0.0
+joblib==1.3.2
+loguru==0.7.2
+slowapi>=0.1.9
+
+# --- PDF / Report Generation ---
+# reportlab 4.x: AI-assisted Weekly Wellness + Doctor/Therapist PDF reports
+# Used by: backend/report_generator.py  (routers/reports.py endpoints)
+# Compatible with: Python 3.10+, Pillow 10.x, works headless/no GUI required
+reportlab==4.1.0

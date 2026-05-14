@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv/
+.venv_old/
+*venv*/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Binaries & Archives
+*.zip
+*.tar.gz
+ffmpeg*/
+
+# Machine Learning models
+*.pt
+*.pth
+
+# Databases
+*.duckdb
+*.db
+
+# Training datasets & logs
+FER2013/
+fer2013/
+rafdb/
+daic_woz/
+training/emotion_model.pt
+training/mindcast_model.pt
+training/drug_gnn.pt
+training/training.log
+
+# Keys & secrets (large/sensitive)
+neopulse_keys.json
+backend/neopulse_keys.json
+backend/falcon_keys.json
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+uvicorn.log
+
+# Output artifacts (large generated files)
+outputs/pqc_public_key.json
+
+# Embedded repos
+NeoPulse_Frontend/
+
+# Gemini agent
+.gemini/
